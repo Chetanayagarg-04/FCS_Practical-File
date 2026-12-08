@@ -1,0 +1,10 @@
+# Practical 7 - commands used (from the command reference table of the practical file)
+
+git init    # Initializes a new empty Git repository in the current directory
+git status    # Displays the status of working directory and staging area files
+git add <file>    # Stages specified file changes for the next commit
+git add .    # Stages all modified and untracked files in the current directory
+git commit -m "msg"    # Permanently saves staged changes into repository history
+git diff    # Shows line-by-line differences between working copy and staging area
+git log    # Displays chronological commit history
+git log --oneline    # Displays history in a simplified one-line format

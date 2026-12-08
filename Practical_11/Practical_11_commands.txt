@@ -1,0 +1,22 @@
+# Practical 11 - commands used (from the command reference table of the practical file)
+
+pwd    # Displays the current working directory
+ls    # Displays files and folders
+mkdir cloudlab    # Creates a directory named cloudlab
+cd cloudlab    # Moves into the directory
+echo "Cloud Computing Lab" > test.txt    # Creates test.txt with text
+cat test.txt    # Shows file content
+whoami    # Shows the logged-in user
+free -h    # Shows RAM usage
+df -h    # Shows available and used disk space
+uname -a    # Shows OS and kernel information
+pwd
+ls
+mkdir cloudlab
+cd cloudlab
+echo
+cat test.txt
+whoami
+free -h
+df -h
+uname -a

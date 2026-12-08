@@ -1,0 +1,12 @@
+# Practical 13 - commands used (from the command reference table of the practical file)
+
+top    # Displays running processes and CPU/memory usage
+htop    # Interactive view of running processes and system resources
+vmstat    # Displays CPU, memory, processes and system activity
+iostat    # Displays CPU and disk I/O statistics
+free    # Displays memory and swap usage
+top
+htop
+vmstat
+iostat
+free -h

@@ -1,0 +1,80 @@
+PRACTICAL 12
+============================================================
+Subject : Fundamentals of Computer Science (26CSE0107)
+Student : Chetanaya Garg | Roll No. 2610991069
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+TITLE
+-----
+Virtualization: Creating and Using a Virtual Machine
+
+AIM
+---
+To understand the concept of virtualization by creating and using a virtual machine in a
+virtualization environment.
+
+DETAILS
+-------
+Files      : (no separate code file - command based practical)
+How to run : Commands are executed in the Linux terminal (Ubuntu); outputs are shown as screenshots in the PDF
+Output     : Screenshots are included in the PDF practical file in the root folder.
+
+CONTENT OF THE PRACTICAL FILE
+-----------------------------
+Requirements
+
+•  Computer/Laptop
+
+•  Virtualization software: Oracle VirtualBox
+
+•  Ubuntu Linux ISO file
+
+•  Minimum 4 GB RAM recommended
+
+•  Internet connection
+
+Theory
+
+Virtualization is a technology that allows one physical computer to create and run multiple virtual
+computers, called Virtual Machines (VMs). A VM behaves like a real computer and has its own
+operating system, CPU allocation, RAM, storage and network connection. VirtualBox is virtualization
+software used to create and run VMs. The layers are:
+
+Physical Computer  ->  VirtualBox  ->  Virtual Machine  ->  Ubuntu Linux
+
+Part A - Creating the virtual machine
+
+•  Step 1: Download and install Oracle VirtualBox (https://www.virtualbox.org/) and open it.
+
+•  Step 2: Click New, enter the VM name Ubuntu-Lab, select Linux and Ubuntu (64-bit), click Next.
+
+•  Step 3: Allocate memory of 4096 MB (4 GB), click Next.
+
+•  Step 4: Select 'Create a virtual hard disk now' -> VDI (VirtualBox Disk Image) -> Dynamically
+   allocated -> 25 GB -> Create.
+
+•  Step 5: Select the VM, click Start, choose the Ubuntu ISO, follow the installer, create the user
+   name and password and complete the installation.
+
+Part B - Using the virtual machine
+
+The Ubuntu-Lab VM was started and the following commands were executed in its terminal:
+
+Observation
+
+S. No. | Activity                | Observation
+-------+-------------------------+-------------------
+1      | Virtualization software | Oracle VirtualBox
+2      | Virtual machine name    | Ubuntu-Lab
+3      | Guest operating system  | Ubuntu Linux
+4      | RAM allocated           | 2 GB
+5      | Virtual disk            | 20 GB
+6      | Directory created       | lab
+7      | File created            | test.txt
+8      | File content            | Virtualization Lab
+
+
+RESULT
+------
+A virtual machine named Ubuntu-Lab was created using VirtualBox, Ubuntu Linux was installed in it and basic Linux operations were performed inside the virtual machine. Thus, the concept of virtualization was successfully demonstrated.

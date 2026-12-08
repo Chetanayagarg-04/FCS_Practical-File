@@ -1,0 +1,19 @@
+# Practical 4 - commands used (from the command reference table of the practical file)
+
+whoami    # Effective user name
+id    # User and group IDs
+who    # Who is logged in
+tty    # Terminal file name
+su    # Switch user
+sudo    # Run command as root
+uname    # System information
+uptime    # Run time and load average
+free    # Memory usage
+hostname    # Show/set host name
+date    # Date and time
+cal    # Calendar
+man    # Manual pages
+help    # Bash built-in help
+history    # Command history
+clear    # Clear screen
+reboot    # Restart the system

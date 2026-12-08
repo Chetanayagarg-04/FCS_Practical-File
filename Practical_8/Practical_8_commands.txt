@@ -1,0 +1,6 @@
+# Practical 8 - commands used (from the command reference table of the practical file)
+
+pwd / ls / cd    # Print directory / list / change
+mkdir, touch, cp, mv, rm    # Create dirs/files, copy, move, delete
+cat, less, head, tail    # Whole file, paginated, first/last lines
+man, whatis, --help    # Manual, one-line summary, inline help

@@ -1,0 +1,41 @@
+PRACTICAL 3
+============================================================
+Subject : Fundamentals of Computer Science (26CSE0107)
+Student : Chetanaya Garg | Roll No. 2610991069
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+TITLE
+-----
+Directory-oriented Commands: cd, pwd, mkdir, rmdir and their Options
+
+AIM
+---
+To manage the Linux directory hierarchy using pwd, cd, mkdir and rmdir, including logical/physical
+paths, nested directory creation with permissions, and safe removal of empty directories.
+
+DETAILS
+-------
+Files      : Practical_3_commands.txt
+How to run : Commands are executed in the Linux terminal (Ubuntu); outputs are shown as screenshots in the PDF
+Output     : Screenshots are included in the PDF practical file in the root folder.
+
+CONTENT OF THE PRACTICAL FILE
+-----------------------------
+Command | Purpose                  | Options
+--------+--------------------------+-------------------------------------------------------------
+pwd     | Print working directory  | -L logical path (default, keeps sym links), -P physical path (resolves symlinks)
+cd      | Change directory         | cd / cd ~ home, cd .. parent, cd - previous, cd / root, -P use physical path
+mkdir   | Make directories         | -p create parents as needed, -m set mode (permissions), -v verbose
+rmdir   | Remove empty directories | -p remove parent directories too, -v verbose, --ignore-fail-on-non-empty
+
+pwd and cd with a symbolic link
+
+mkdir with -p, -m and -v
+
+rmdir with -p and -v
+
+
+RESULT
+------
+Directory commands pwd, cd, mkdir and rmdir were executed with the options -L, -P, -p, -m and -v; the difference between logical and physical paths and the safety of rmdir (it refuses to delete non-empty directories) were observed.

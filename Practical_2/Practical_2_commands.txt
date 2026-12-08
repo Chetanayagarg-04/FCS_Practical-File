@@ -1,0 +1,10 @@
+# Practical 2 - commands used (from the command reference table of the practical file)
+
+ls    # List directory contents
+cd    # Change directory
+cp    # Copy files/directories
+mv    # Move or rename
+rm    # Remove files/directories
+cat    # Display whole file
+whereis    # Locate binary, source and manual of a command
+whatis    # One-line description of a command

@@ -1,0 +1,6 @@
+# Practical 3 - commands used (from the command reference table of the practical file)
+
+pwd    # Print working directory
+cd    # Change directory
+mkdir    # Make directories
+rmdir    # Remove empty directories

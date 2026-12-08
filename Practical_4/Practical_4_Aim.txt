@@ -1,0 +1,62 @@
+PRACTICAL 4
+============================================================
+Subject : Fundamentals of Computer Science (26CSE0107)
+Student : Chetanaya Garg | Roll No. 2610991069
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+TITLE
+-----
+Basic and User Status Commands
+
+AIM
+---
+To use the basic and user-status commands su, sudo, man, help, history, who, whoami, id, uname,
+uptime, free, tty, cal, date, hostname, reboot and clear with their options.
+
+DETAILS
+-------
+Files      : Practical_4_commands.txt
+How to run : Commands are executed in the Linux terminal (Ubuntu); outputs are shown as screenshots in the PDF
+Output     : Screenshots are included in the PDF practical file in the root folder.
+
+CONTENT OF THE PRACTICAL FILE
+-----------------------------
+Command  | Function                  | Options
+---------+---------------------------+-------------------------------------------------------------
+whoami   | Effective user name       | -
+id       | User and group IDs        | -u UID, -g GID, -G all groups, -n names
+who      | Who is logged in          | -H heading, -b last boot, -a all
+tty      | Terminal file name        | -s silent
+su       | Switch user               | - / -l login shell, -c run one command
+sudo     | Run command as root       | -u user, -i login shell, -l list privileges, -v validate, -k reset timestamp
+uname    | System information        | -a all, -s kernel name, -r release, -m architecture
+uptime   | Run time and load average | -p pretty, -s since
+free     | Memory usage              | -h human readable, -m MB, -g GB, -s seconds
+hostname | Show/set host name        | -i address, -I all addresses, -f FQDN
+date     | Date and time             | -u UTC, +FORMAT, -s set
+cal      | Calendar                  | -3 three months, -y year, -j Julian
+man      | Manual pages              | -k keyword search, -f whatis
+help     | Bash built-in help        | -d short description, -m pseudo-manpage
+history  | Command history           | N last N, -c clear, -d delete entry
+clear    | Clear screen              | -x keep scrollback
+reboot   | Restart the system        | -f force, -p power off
+
+(i) User identity and session management
+
+(ii) Privilege escalation (su and sudo)
+
+(iii) System telemetry and environment
+
+(iv) Help and navigation aids
+
+(v) Terminal control and power management
+
+clear clears the terminal screen (clear -x keeps the scrollback). reboot restarts the system
+immediately (reboot -p powers it off). These two commands are described here but were not run in the
+screenshots, since reboot would restart the machine and clear would erase the captured output.
+
+
+RESULT
+------
+All user-status, privilege, system-information, help and terminal-control commands were studied and executed, and the output of each was observed.

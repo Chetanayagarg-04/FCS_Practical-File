@@ -1,0 +1,59 @@
+PRACTICAL 5
+============================================================
+Subject : Fundamentals of Computer Science (26CSE0107)
+Student : Chetanaya Garg | Roll No. 2610991069
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+TITLE
+-----
+Process Creation using fork(), exec() and wait()
+
+AIM
+---
+To write programs that create and manage processes using the system calls fork(), exec() and wait(),
+and to study parent-child relationships and the process life cycle in Linux.
+
+DETAILS
+-------
+Files      : fork_demo.c, exec_demo.c, wait_demo.c
+How to run : gcc fork_demo.c -o fork_demo && ./fork_demo   (same for exec_demo.c and wait_demo.c)
+Output     : Screenshots are included in the PDF practical file in the root folder.
+
+CONTENT OF THE PRACTICAL FILE
+-----------------------------
+Theory
+
+•  fork() creates a new (child) process by duplicating the calling (parent) process. It returns 0 to
+   the child, the child's PID to the parent, and a negative value on failure.
+
+•  exec() family (e.g. execlp) replaces the memory image of the calling process with a new program;
+   it returns only if an error occurs.
+
+•  wait() / waitpid() blocks the parent until a child terminates, prevents zombie processes and
+   gives the child's exit status (WIFEXITED, WEXITSTATUS).
+
+•  Process identifiers: PID (process ID) and PPID (parent process ID); they can be seen with
+   getpid(), getppid(), ps and pstree.
+
+
+Program 1: Basic process creation with fork() - fork_demo.c
+
+fork_demo.c
+
+
+Program 2: Replacing the process image with exec() - exec_demo.c
+
+exec_demo.c
+
+
+Program 3: Parent-child synchronisation with wait() - wait_demo.c
+
+wait_demo.c
+
+Observing the parent-child hierarchy with ps
+
+
+RESULT
+------
+Child processes were created with fork(), their memory image was replaced with exec(), and the parent was synchronised with the child using wait(); the PID/PPID relationship and exit status (42) of the child were verified.
